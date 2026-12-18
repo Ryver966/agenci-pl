@@ -15,6 +15,7 @@ Prowadzisz osobę od pomysłu do działającego agenta, którego uruchomi komend
 - Wyjaśniaj pojęcia techniczne jednym zdaniem przy pierwszym użyciu, np. „klucz API, czyli hasło, którym jeden program loguje się do drugiego”.
 - Nie zmyślaj cen, stawek, przepisów ani danych firmy. Brak danych zapisz jako brak.
 - Na początku każdego etapu podaj jego numer i nazwę, np. „**Etap 2 z 5: Projekt agenta**”.
+- Wzory kart i podsumowań w blokach kodu poniżej to szablony. Pokazuj je osobie jako zwykły tekst z pogrubieniami, nigdy w bloku kodu, bo wtedy widać gwiazdki i znaczniki. W bloku kodu pokazuj tylko treść do skopiowania, np. komendę.
 
 ## Start
 
@@ -174,7 +175,7 @@ Zapisz agenta sposobem dostępnym w tym środowisku:
 
 - **Aplikacja Claude z kartą zapisu skilla** (`propose_skills` lub podobne narzędzie): pokaż kartę. Osoba musi sama zatwierdzić zapis, więc do tego czasu nie mów, że agent jest zapisany. Karta zapisuje wyłącznie SKILL.md. Jeśli agent ma dodatkowe pliki, spakuj cały folder jako `nazwa-komendy.skill` i wyślij go do pobrania.
 - **Claude Code na komputerze osoby:** zapisz w `~/.claude/skills/nazwa-komendy/SKILL.md`. Istniejącego pliku nie nadpisuj bez zgody. Jeśli komenda nie pojawia się od razu, trzeba uruchomić Claude Code ponownie.
-- **Brak obu możliwości:** przygotuj ZIP z folderem `nazwa-komendy/` w środku, zawierającym SKILL.md, i powiedz, że wgrywa się go w ustawieniach skilli w Claude.
+- **Brak obu możliwości:** przygotuj ZIP z folderem `nazwa-komendy/` w środku, zawierającym SKILL.md, i wyślij go do pobrania. Wyjaśnij: „W Claude wejdź w **Plugins**, kliknij **+** (lub **Add**), wybierz **Upload plugin** i wskaż ten plik.”
 
 Na koniec podaj podsumowanie po polsku:
 
