@@ -25,10 +25,17 @@ agenci-pl/
 - **Catalog agents are named `AGENT.md`, not `SKILL.md`**, so they don't load automatically as part of the plugin. The store installs a copy as the user's **own** skill, so the builder's "Ulepszanie agenta" flow can update it. Plugin skills can't be edited by the user.
 - **Agents built by the builder are personal skills**, not part of this plugin. Their commands have no prefix (`/nazwa`).
 
+## Language policy
+
+- **Instructions for Claude are in English**: the builder, the store, and every agent the builder creates or the store ships. Claude follows long instructions most reliably in English.
+- **Everything the user sees is in Polish**: messages, questions, cards, summaries, results. Fixed user-facing texts are written in Polish inside the English instructions.
+- **`description` fields stay in Polish.** They show in the Plugins list and are matched against users' Polish messages to decide when a skill is used.
+- Agents built before this change (fully Polish) keep working. The builder keeps their language when updating them unless the user asks to convert.
+
 ## Adding a ready agent to the store
 
 1. Build it with `/agenci:kreator` (or write it by hand from the builder's template, including the "Ulepszanie agenta" section).
-2. Save it as `plugins/agenci/skills/sklep/katalog/<command>/AGENT.md`. Its `name` must equal `<command>`.
+2. Save it as `plugins/agenci/skills/sklep/katalog/<command>/AGENT.md`. Its `name` must equal `<command>`. Follow the language policy above (English instructions, Polish `description` and user-facing texts).
 3. Add an entry to `katalog/INDEKS.md` (template at the bottom of the file).
 4. Commit and push. Users with Sync automatically get it; others get it via "Check for updates".
 
