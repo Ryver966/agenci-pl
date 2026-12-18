@@ -1,0 +1,8 @@
+{
+  "name": "agenci",
+  "displayName": "Agenci PL",
+  "description": "Twórz własnych agentów Claude po polsku i instaluj gotowych ze sklepu. Komendy: /agenci:kreator i /agenci:sklep.",
+  "author": {
+    "name": "Ryver966"
+  }
+}

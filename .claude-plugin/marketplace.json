@@ -1,0 +1,14 @@
+{
+  "name": "agenci-pl",
+  "description": "Polscy agenci Claude dla osób nietechnicznych: kreator własnych agentów i sklep z gotowymi agentami.",
+  "owner": {
+    "name": "Ryver966"
+  },
+  "plugins": [
+    {
+      "name": "agenci",
+      "source": "./plugins/agenci",
+      "description": "Kreator agentów (/agenci:kreator) i sklep z gotowymi agentami (/agenci:sklep). Wszystko po polsku."
+    }
+  ]
+}
