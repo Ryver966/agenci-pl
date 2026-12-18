@@ -42,7 +42,10 @@ Jeśli kreator przywita Cię po polsku, wszystko działa. 🎉
 /agenci:kreator agent do wyceny kursów i rozliczeń z uczestnikami
 ```
 
-Kreator zada kilka pytań, pokaże projekt do akceptacji, pomoże z dostępami i zapisze agenta.
+Kreator zapyta, którą drogą chcesz iść:
+
+- **Standardowo (polecane):** kilka pytań, projekt do akceptacji i pomoc z dostępami. Agent jest lepiej dopasowany i bardziej szczegółowy, bo dostaje więcej informacji o Twojej pracy.
+- **Szybko:** 2 pytania i gotowe. Agent jest bardziej ogólny, ale sam dopyta o brakujące rzeczy przy pierwszych zadaniach.
 Potem uruchamiasz go jego własną komendą, np. `/wyceny-kursow`.
 
 **Gotowy agent:** wpisz `/agenci:sklep`, wybierz agenta z listy i zatwierdź zapis.
